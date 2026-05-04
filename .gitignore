@@ -1,3 +1,4 @@
 # Para que no se suban los modelos (se descargarán según se necesiten)
 /models/*
 /speech/__pycache__/*
+/brain/__pycache__/*
