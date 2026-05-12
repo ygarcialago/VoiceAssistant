@@ -2,7 +2,6 @@ from brain.normalize import normalize
 from brain.intent import build_intent, execute
 
 from speech.stt import STT
-import os
 
 stt = STT()
 
